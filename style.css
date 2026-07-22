@@ -506,3 +506,39 @@ html.js .odslon--pozniej{transition-delay:.15s}
 .strona-404{min-height:60svh;display:grid;place-content:center;text-align:center;padding:3rem 1.2rem}
 .strona-404 h1{font-size:clamp(3rem,10vw,6rem);margin-bottom:.2em}
 .strona-404 .dopisek{transform:rotate(-2deg)}
+
+/* ============================================================
+   WARIANT B — „NOTATNIK Z PLENERU": charakter odręczny / polaroid
+   ============================================================ */
+/* naprawa tekstów zapisanych na sztywno w granacie -> ciepły brąz */
+.hero__opis,.wstep-sekcji,.uwaga-spotkan,.karta-miejscowki__adres,.pytania details p,.akordy__wstep,.akordy-grupa__opis,.akord-interwaly__opis,.akordy-progresja__nota,.akordy__zrodlo,.karta-akordu__warianty{color:#5c4736}
+.hero__drobiazg{color:#7a6450}
+/* HERO — wielki odręczny napis */
+.hero h1{margin-bottom:.35em}
+.hero__marka{display:block;font-family:var(--f-reczna);font-weight:700;font-size:clamp(3.4rem,13vw,6rem);line-height:.82;color:var(--atrament);letter-spacing:0;transform:rotate(-2deg)}
+.hero__marka .lokalizacja{font-style:normal;color:var(--miedz)}
+.hero__pod{display:block;font-family:var(--f-tytul);font-weight:560;font-size:clamp(1.05rem,2.4vw,1.45rem);color:var(--atrament);margin-top:.5rem;line-height:1.15}
+.hero__haslo{font-family:var(--f-reczna);font-style:normal;font-weight:600;font-size:clamp(1.35rem,3.2vw,1.9rem);color:var(--petrol)}
+/* HERO obraz jako polaroid z taśmą washi */
+.hero__obraz.hero__polaroid{min-height:0;-webkit-mask-image:none;mask-image:none;background:#fffdf6;padding:.8rem .8rem 2.8rem;border-radius:3px;box-shadow:0 26px 52px -24px rgba(52,37,26,.6);transform:rotate(-2deg);max-width:440px;margin-inline:auto}
+.hero__polaroid img{-webkit-mask-image:none;mask-image:none;border-radius:2px}
+.hero__polaroid figcaption{position:absolute;left:0;right:0;bottom:.85rem;text-align:center;font-family:var(--f-reczna);font-weight:700;font-size:1.3rem;color:var(--atrament)}
+.washi{position:absolute;z-index:3;width:6rem;height:2rem;box-shadow:0 4px 8px -5px rgba(52,37,26,.5)}
+.washi--1{top:-.7rem;left:1.4rem;transform:rotate(-7deg);background:repeating-linear-gradient(45deg,#e9c98bd9,#e9c98bd9 6px,#dcb872d9 6px,#dcb872d9 12px);border:1px solid rgba(180,140,60,.4)}
+.washi--2{top:-.55rem;right:1.6rem;transform:rotate(6deg);background:repeating-linear-gradient(-45deg,#a8c9a8d9,#a8c9a8d9 6px,#93b893d9 6px,#93b893d9 12px);border:1px solid rgba(76,122,84,.4)}
+/* sekcja „co nas łączy" */
+.dopisek--srodek{display:block;text-align:center}
+.dopisek--srodek::before{content:"◂ "}.dopisek--srodek::after{content:" ▸"}
+.tytul-sekcji--srodek{text-align:center}
+.co-nas-laczy .wstep-sekcji{margin-inline:auto;text-align:center}
+.wartosci-siatka{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(11rem,100%),1fr));gap:clamp(1rem,2.5vw,1.6rem);margin-top:2rem}
+.wartosc{display:flex;flex-direction:column;align-items:center;text-align:center;gap:.5rem;background:var(--papier-jasny);border:1.5px solid rgba(52,37,26,.16);border-radius:14px;padding:1.5rem 1rem;box-shadow:0 14px 30px -24px rgba(52,37,26,.5);transform:rotate(-.8deg)}
+.wartosc:nth-child(2n){transform:rotate(.9deg)}
+.wartosc svg{width:2.5rem;height:2.5rem;stroke:var(--miedz);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.wartosc b{font-family:var(--f-tytul);font-weight:600;font-size:1.18rem;color:var(--atrament)}
+.wartosc span{font-size:.9rem;color:#6b5544;line-height:1.4}
+/* karty „przypięte" pod lekkim kątem */
+.karta-miejscowki{transform:rotate(-.6deg)}
+.karta-miejscowki:nth-child(2n){transform:rotate(.7deg)}
+.karta-miejscowki:nth-child(3n){transform:rotate(-.4deg)}
+@media(max-width:840px){.hero__polaroid{transform:rotate(-1.5deg)}}
