@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /handpan-lodz-b/
+Disallow: /handpan-lodz-b/strefa-czlonkow/
+
+Sitemap: https://powtarzasie.github.io/handpan-lodz-b/sitemap.xml
